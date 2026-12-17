@@ -1,7 +1,7 @@
 # Site Status
 
 
-## Last Updated : 2026-12-16
+## Last Updated : 2026-12-17
 
 | Name | Neo's World | Neo's App |
 |------|---|---|
@@ -11,10 +11,10 @@
 | Message                  | HTTPS Is Alive | HTTPS Is Alive |
 | Domain Registration Date | 2020-11-01 | 2020-07-24 |
 | Domain Expiry Date       | 2026-11-01 | 2099-07-24 |
-| Domain Days Left         | ⚠️ -45 | 26518 |
+| Domain Days Left         | ⚠️ -46 | 26517 |
 | Cert Renew Date          | - | 2026-07-01 |
 | Cert Expiry Date         | - | 2026-09-29 |
-| Cert Days Left           | - | ⚠️ -78 |
+| Cert Days Left           | - | ⚠️ -79 |
 
 
 ## Links
